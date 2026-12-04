@@ -209,7 +209,8 @@ section{padding:56px 0}
 .hn .links a{text-decoration:none;color:inherit}
 .hn .links a:hover,.hn .links a[aria-current]{color:var(--forest)}
 .hn .links a.go{background:var(--forest);color:#fff;border-radius:7px;padding:10px 14px;font-weight:700}
-@media(max-width:760px){.hn{height:68px}.hn .in{width:calc(100% - 34px)}.hn .brand{font-size:21px}.hn .links{gap:14px}.hn .links a:not(.go){display:none}}
+.hn .nav-dd{position:relative}.hn .nav-dd-btn{border:0;background:transparent;padding:0;font:inherit;font-weight:600;font-size:13px;color:inherit;display:inline-flex;align-items:center;gap:6px;cursor:pointer}.hn .nav-dd-btn:after{content:'▾';font-size:10px;line-height:1;opacity:.7}.hn .nav-dd-btn:hover,.hn .nav-dd:focus-within .nav-dd-btn{color:var(--forest)}.hn .nav-dd-menu{display:none;position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);min-width:240px;background:var(--white,#fffefa);border:1px solid var(--line);border-radius:9px;box-shadow:0 25px 60px rgba(26,36,30,.09);padding:8px;z-index:60}.hn .nav-dd:hover .nav-dd-menu,.hn .nav-dd:focus-within .nav-dd-menu{display:block}.hn .nav-dd-menu a{display:block;padding:10px 12px;border-radius:6px;color:var(--ink);white-space:nowrap}.hn .nav-dd-menu a:hover{background:#e6efe9;color:var(--forest)}.hn .nav-dd-menu a small{display:block;margin-top:3px;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.04em;color:var(--muted);font-weight:500}
+@media(max-width:760px){.hn{height:68px}.hn .in{width:calc(100% - 34px)}.hn .brand{font-size:21px}.hn .links{gap:14px}.hn .links a:not(.go),.hn .nav-dd{display:none}}
 html{scroll-behavior:smooth}
 section[id]{scroll-margin-top:96px}
 .layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;max-width:1380px;margin:0 auto;padding:0 20px}
@@ -225,7 +226,7 @@ section[id]{scroll-margin-top:96px}
 </style>
 </head>
 <body>
-<nav class="hn"><div class="in"><a class="brand" href="/"><span class="bm">●</span>Tacit<span style="font-weight:400;color:#788078"> / Agentic Mission Rooms</span></a><div class="links"><a href="/#audiences">Who it's for</a><a href="/#chassis">How it works</a><a href="/#mission">See a Mission Room</a><a href="/#research">Research</a><a href="/open-source/UnderstandingChassis.html" aria-current="page">Open Source</a><a class="go" href="/#contact">Want to Partner ↗</a></div></div></nav>
+<nav class="hn"><div class="in"><a class="brand" href="/"><span class="bm">●</span>Tacit<span style="font-weight:400;color:#788078"> / Agentic Mission Rooms</span></a><div class="links"><a href="/#audiences">Who it's for</a><a href="/#chassis">How it works</a><a href="/#mission">See a Mission Room</a><div class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">Case studies</button><div class="nav-dd-menu" role="menu"><a role="menuitem" href="/case-studies/versatile-consulting-ctrl-d.pdf" target="_blank" rel="noopener">Versatile Consulting<small>CTRL+D · Organizational Change Management</small></a></div></div><a href="/#research">Research</a><a href="/open-source/UnderstandingChassis.html" aria-current="page">Open Source</a><a class="go" href="/#contact">Want to Partner ↗</a></div></div></nav>
 
 <div class="layout"><aside class="sidenav" aria-label="On this page"><div class="sn-t">On this page</div><a href="#philosophy">Philosophy</a><a href="#architecture">Architecture</a><a href="#fork">How a fork comes together</a><a href="#workflow">Mission workflow</a><a href="#capabilities">Core capabilities</a><a href="#forks">Industry forks</a><a href="#ports">Why ports</a><a href="#deployment">Deployment models</a><a href="#involved">Get involved</a></aside><main>
 <section class="hero" id="philosophy"><div class="w">
